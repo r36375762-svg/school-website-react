@@ -3,7 +3,7 @@ function About() {
     <>
       <section className="page-hero about-hero"><div className="container"><span className="eyebrow light">GET TO KNOW US</span><h1>About our school</h1><p>A welcoming community where every student is encouraged to learn and grow.</p></div></section>
       <section className="section container split-section">
-        <div><span className="eyebrow">OUR STORY</span><h2>Growing together since day one.</h2><p>ABC Public School is built on the belief that every child has the ability to do wonderful things. We provide a supportive environment where students can explore their interests, learn from challenges and celebrate progress.</p><p>Our school brings together committed teachers, curious learners and supportive families to create a community focused on achievement and well-being.</p></div>
+        <div><span className="eyebrow">OUR STORY</span><h2>Growing together since day one.</h2><p>Sawan Sr. Sec. School is built on the belief that every child has the ability to do wonderful things. We provide a supportive environment where students can explore their interests, learn from challenges and celebrate progress.</p><p>Our school brings together committed teachers, curious learners and supportive families to create a community focused on achievement and well-being.</p></div>
         <img className="rounded-image" src="/src/assets/school-campus.svg" alt="Illustration of the school campus" />
       </section>
       <section className="soft-section section"><div className="container values-grid">
